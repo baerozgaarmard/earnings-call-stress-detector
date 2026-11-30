@@ -25,7 +25,7 @@
 
 ### 🚀 Live demo
 
-**[earnings-call-stress-detector-front.vercel.app](https://earnings-call-stress-detector-front.vercel.app)** — the UI, hosted on Vercel. Transcription (Whisper) and scoring (FinBERT) run in the FastAPI backend on your machine, so the hosted UI loads but analysis needs the backend — clone the repo and follow **Run it** below.
+**[earnings-call-stress-detector-front.vercel.app](https://earnings-call-stress-detector-front.vercel.app)** — the UI, hosted on Vercel. Transcription (Whisper) and scoring (FinBERT) run in the FastAPI backend on your machine, so the hosted UI loads but analysis needs the backend — clone the repo and follow **Run it** below. Want the whole app live, not just the UI? The backend needs Whisper + FinBERT (torch, ~1 GB of models), so it needs a host that runs heavy long-lived containers — Railway or Render can do it, but the deploy is big and cold starts are slow; Vercel's serverless functions can't run it.
 
 ### 📸 Screenshots
 
