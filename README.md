@@ -23,6 +23,16 @@
 
 </div>
 
+### 🚀 Live demo
+
+**[earnings-call-stress-detector-front.vercel.app](https://earnings-call-stress-detector-front.vercel.app)** — the UI, hosted on Vercel. Transcription (Whisper) and scoring (FinBERT) run in the FastAPI backend on your machine, so the hosted UI loads but analysis needs the backend — clone the repo and follow **Run it** below.
+
+### 📸 Screenshots
+
+![AAPL 2025-01-30 — stress 49.8, 5-day return −1.84%](docs/screenshots/analysis.png)
+
+*Sample call is Piper TTS (synthetic voice, not a real CEO). The backtest honestly reports n=1 — too few calls to conclude anything.*
+
 ---
 
 ### 👋 About
