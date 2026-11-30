@@ -1,0 +1,26 @@
+# Pinned to the versions verified working on 2026-11-30 (Python 3.12, CPU-only).
+# Install: python -m venv .venv && .venv/bin/pip install -r requirements.txt
+# torch MUST come from the CPU index (the default index serves CUDA wheels):
+#   .venv/bin/pip install torch --index-url https://download.pytorch.org/whl/cpu
+# (torch is listed below for completeness; install it from the CPU index first.)
+fastapi==0.165.0
+uvicorn==0.55.0
+python-multipart==0.0.34
+yfinance==1.8.0
+librosa==1.0.1
+faster-whisper==1.2.1
+soundfile==0.14.0
+numpy==2.5.5
+scipy==1.18.1
+httpx==0.29.0
+torch==2.15.0+cpu
+transformers==5.24.1
+pytest==9.2.0
+# piper-tts is used ONLY to generate the bundled sample clip (sample/);
+# it is not needed to run the server.
+piper-tts==1.8.0
+# NOTE: faster-whisper 1.2.1 calls av.open(..., metadata_errors=...), which
+# PyAV >= 15 removed, so pip resolves av 19 and Whisper's built-in file
+# decoding breaks. app/transcribe.py decodes with librosa instead and passes
+# a float array to Whisper, so av is never exercised. Do not "fix" this by
+# downgrading av: av 14.x has no cp312 wheel here and fails to build.
